@@ -1,0 +1,46 @@
+{
+  "manifestVersion": 1,
+  "minAppVersion": "1.0.0",
+  "recommendedAppVersion": "1.0.0",
+  "baseCdnUrl": "https://raw.githubusercontent.com/tgteem/battlezone-liveops/main",
+  "updatedAtIso": "2026-12-20T00:00:00Z",
+  "patchNotes": "Studio Live-Ops v1: Mini-patch engine, SHA-256 verification, DLC Resource Store, Weekend Modes, and Hinglish support.",
+  "packs": [
+    {
+      "id": "core_operator_glb",
+      "name": "Core Operator Rig (20 Anims)",
+      "category": "CHARACTER",
+      "version": 1,
+      "sizeMb": 0.43,
+      "url": "",
+      "assetPath": "models/operator.glb",
+      "sha256": "bundled",
+      "required": true,
+      "enabled": true
+    },
+    {
+      "id": "core_liveops_config",
+      "name": "Live Balance & Event Config",
+      "category": "CONFIG",
+      "version": 1,
+      "sizeMb": 0.02,
+      "url": "",
+      "assetPath": "liveops/config.json",
+      "sha256": "bundled",
+      "required": true,
+      "enabled": true
+    },
+    {
+      "id": "core_dlc_catalog",
+      "name": "DLC Resource Catalog",
+      "category": "CATALOG",
+      "version": 1,
+      "sizeMb": 0.02,
+      "url": "",
+      "assetPath": "liveops/catalog.json",
+      "sha256": "bundled",
+      "required": true,
+      "enabled": true
+    }
+  ]
+}

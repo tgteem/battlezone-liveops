@@ -1,0 +1,141 @@
+{
+  "configVersion": 1,
+  "abRolloutPercent": 100,
+  "maintenance": {
+    "enabled": false,
+    "title": "Server Maintenance",
+    "message": "Battlezone servers are being upgraded for smoother 100-player matches. Please check back shortly.",
+    "etaText": "Back online in ~15 mins"
+  },
+  "appUpdate": {
+    "minAppVersion": "1.0.0",
+    "latestAppVersion": "1.0.0",
+    "forceUpdate": false,
+    "notes": "Latest build ready with 50 Bot AI Physics Phases, 20 Character Animations & Live-Ops DLC Store.",
+    "storeUrl": ""
+  },
+  "notice": {
+    "active": true,
+    "theme": "NEW_YEAR",
+    "title": "WINTER SHOWDOWN • LIVE EVENT",
+    "body": "Claim Daily Login rewards, redeem gift codes & play Weekend 2X XP!",
+    "endsInHours": 72
+  },
+  "weekendModes": {
+    "doubleXp": true,
+    "fastZone": false,
+    "sniperOnly": false,
+    "lowGravity": false,
+    "xpMultiplier": 2.0,
+    "zoneSpeedMultiplier": 1.0,
+    "gravityScale": 1.0
+  },
+  "weatherPreset": "CLEAR",
+  "lobbyTheme": {
+    "name": "GOLDEN HANGAR",
+    "zenithHex": "#172947",
+    "horizonHex": "#857566",
+    "fogDensity": 0.015,
+    "rimLightHex": "#F5A623",
+    "defaultPose": "IDLE",
+    "cameraFovDelta": 0.0,
+    "showEventBackdrop": true
+  },
+  "weaponBalance": {
+    "damageScale": 1.0,
+    "recoilScale": 1.0,
+    "fireRateScale": 1.0,
+    "lootMultiplier": 1,
+    "safeZoneSpeedScale": 1.0,
+    "overrides": {
+      "M416": { "damage": 28, "recoilKick": 0.70, "fireRateMs": 95 },
+      "AKM": { "damage": 38, "recoilKick": 1.25, "fireRateMs": 120 },
+      "AWM": { "damage": 105, "recoilKick": 2.10, "fireRateMs": 1150 },
+      "KAR98K": { "damage": 85, "recoilKick": 1.90, "fireRateMs": 1180 }
+    }
+  },
+  "botBalance": {
+    "difficultyOverride": "",
+    "accuracyScale": 1.0,
+    "aggressionScale": 1.0,
+    "spawnVarietyEnabled": true
+  },
+  "featureFlags": {
+    "weapons_rpg7": true,
+    "mode_payload": true,
+    "mode_sniper_training": true,
+    "dlc_store": true,
+    "emotes": true,
+    "voice_chat": true,
+    "orbital_strike": true,
+    "energy_shield": true,
+    "holo_decoy": true,
+    "recon_drone": true,
+    "live_events": true,
+    "redeem_codes": true
+  },
+  "redeemCodes": [
+    {
+      "code": "BATTLEZONE100",
+      "rewardBp": 500,
+      "rewardUc": 100,
+      "rewardSilver": 120,
+      "label": "Launch Supply Pack"
+    },
+    {
+      "code": "DIWALI2026",
+      "rewardBp": 800,
+      "rewardUc": 150,
+      "rewardSilver": 200,
+      "label": "Festival Celebration Gift"
+    },
+    {
+      "code": "APEXSQUAD",
+      "rewardBp": 400,
+      "rewardUc": 80,
+      "rewardSilver": 150,
+      "label": "Pro Squad Bonus"
+    },
+    {
+      "code": "HINDIOP",
+      "rewardBp": 350,
+      "rewardUc": 60,
+      "rewardSilver": 100,
+      "label": "India Operator Drop"
+    }
+  ],
+  "loadingTips": {
+    "en": [
+      "Drag horizontally in Lobby to inspect your 3D operator 360°.",
+      "SHA-256 verifies every mini-patch pack before applying.",
+      "Download only the DLC skins & voice packs you want to save storage.",
+      "Bots flank based on your habits — switch angles after firing!"
+    ],
+    "hinglish": [
+      "Lobby me ungli ghumao aur apne 3D operator ko 360° dekho!",
+      "Har mini-patch update SHA-256 se check hoke safe apply hota hai.",
+      "Sirf wahi DLC packs download karo jo chahiye — storage bachegi!",
+      "Bots tumhari movement learn karte hain — fight me cover badalte raho!"
+    ],
+    "hi": [
+      "लॉबी में ड्रैग करके अपने 3D ऑपरेटर को 360° घुमाकर देखें।",
+      "हर मिनी-पैच अपडेट SHA-256 से सत्यापित होकर लागू होता है।",
+      "स्टोरेज बचाने के लिए केवल पसंदीदा DLC पैक डाउनलोड करें।",
+      "बॉट्स आपकी दिशा सीखते हैं — फायरिंग के बाद कवर बदलें!"
+    ]
+  },
+  "remoteStrings": {
+    "en": {
+      "dlc_title": "DLC RESOURCE STORE",
+      "checking_updates": "Checking for updates..."
+    },
+    "hinglish": {
+      "dlc_title": "DLC PACK STORE",
+      "checking_updates": "Updates check ho rahe hain..."
+    },
+    "hi": {
+      "dlc_title": "DLC संसाधन स्टोर",
+      "checking_updates": "अपडेट जांचे जा रहे हैं..."
+    }
+  }
+}
