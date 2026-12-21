@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 4,
+  "catalogVersion": 5,
   "skeletonStandard": "mixamo_shared_v1",
   "storageHint": "Compatible with GitHub Releases, Cloudflare R2, Firebase Hosting & Play Asset Delivery (PAD).",
   "packs": [
