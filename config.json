@@ -1,5 +1,5 @@
 {
-  "configVersion": 1,
+  "configVersion": 6,
   "abRolloutPercent": 100,
   "maintenance": {
     "enabled": false,
@@ -41,6 +41,70 @@
     "cameraFovDelta": 0.0,
     "showEventBackdrop": true
   },
+  "startupMedia": {
+    "enabled": true,
+    "title": "BATTLEZONE",
+    "subtitle": "",
+    "videoUrl": "",
+    "videoVersion": 1,
+    "videoSizeBytes": 0,
+    "videoSha256": "",
+    "audioUrl": "",
+    "audioVersion": 1,
+    "audioSizeBytes": 0,
+    "audioSha256": "",
+    "muteVideoAudio": false,
+    "loopVideo": true,
+    "loopAudio": true,
+    "audioVolume": 0.75,
+    "overlayDimAlpha": 0.42,
+    "accentHex": "#F5A623",
+    "bgTopHex": "#0A1220",
+    "bgBottomHex": "#0D141F",
+    "downloadingTitle": "DOWNLOADING ASSETS",
+    "qualityTitle": "Choose Resource Pack Quality",
+    "showTipsOnDownload": true,
+    "tipIntervalMs": 2600
+  },
+  "loginUi": {
+    "tagline": "",
+    "badgeRight": "100 PLAYERS • 60 FPS",
+    "title": "BATTLEZONE",
+    "overview": "Erangel, Miramar, Sanhok, Vikendi, Livik & 4v4 TDM. Drop with up to 100 combatants.",
+    "pills": ["100P BR", "DUO/SQUAD", "TRAINING"],
+    "guestButton": "PLAY AS GUEST",
+    "userPassButton": "USER / PASS",
+    "signInTab": "SIGN IN",
+    "createAccountTab": "CREATE ACCOUNT",
+    "usernameLabel": "Username (3-24 chars)",
+    "passwordLabel": "Password (min 4 chars)",
+    "loginButton": "LOGIN & DEPLOY",
+    "registerButton": "REGISTER & DEPLOY",
+    "footerHint": "Guest & Username accounts save on this device. Use Google Sign-In for Cloud Sync & Global Leaderboard.",
+    "accentHex": "#F5A623",
+    "secondaryHex": "#00D2FF",
+    "bgTopHex": "#0A1220",
+    "bgBottomHex": "#0D141F",
+    "showStartupMediaBackground": true,
+    "defaultOpenUserPass": false
+  },
+  "loadingUi": {
+    "checkingText": "Loading Battlezone resources...",
+    "hdTitle": "HD PACK",
+    "hdSubtitle": "High-res textures\nFull detail map",
+    "hdBadge": "Full HD Assets",
+    "lowTitle": "LOW PACK",
+    "lowSubtitle": "Smaller download\nSmoother FPS",
+    "lowBadge": "Compact Low-RAM",
+    "qualityFooter": "Saved inside Android/data • Change anytime later",
+    "offlineButton": "CONTINUE OFFLINE",
+    "retryButton": "RETRY"
+  },
+  "accountSync": {
+    "enabled": false,
+    "apiBaseUrl": "",
+    "requireGlobalUniqueName": true
+  },
   "weaponBalance": {
     "damageScale": 1.0,
     "recoilScale": 1.0,
@@ -48,12 +112,66 @@
     "lootMultiplier": 1,
     "safeZoneSpeedScale": 1.0,
     "overrides": {
-      "M416": { "damage": 28, "recoilKick": 0.70, "fireRateMs": 95 },
-      "AKM": { "damage": 38, "recoilKick": 1.25, "fireRateMs": 120 },
-      "AWM": { "damage": 105, "recoilKick": 2.10, "fireRateMs": 1150 },
-      "KAR98K": { "damage": 85, "recoilKick": 1.90, "fireRateMs": 1180 }
+      "M416": { "damage": 28, "recoilKick": 0.70, "fireRateMs": 95, "magSize": 30, "reserveAmmo": 150, "rangeMeters": 140.0, "autoFire": true },
+      "AKM": { "damage": 38, "recoilKick": 1.25, "fireRateMs": 120, "magSize": 30, "reserveAmmo": 120, "rangeMeters": 130.0, "autoFire": true },
+      "AWM": { "damage": 105, "recoilKick": 2.10, "fireRateMs": 1150, "magSize": 5, "reserveAmmo": 25, "rangeMeters": 240.0, "autoFire": false },
+      "KAR98K": { "damage": 85, "recoilKick": 1.90, "fireRateMs": 1180, "magSize": 5, "reserveAmmo": 30, "rangeMeters": 225.0, "autoFire": false }
     }
   },
+  "vehiclePhysics": {
+    "maxSpeedScale": 1.0,
+    "accelRate": 3.5,
+    "steerRateDeg": 115.0,
+    "fuelBurnRate": 0.55,
+    "hpScale": 1.0,
+    "overrides": {
+      "JEEP": { "maxSpeed": 28.0, "accelRate": 3.5, "steerRateDeg": 115.0, "fuelBurnRate": 0.55, "hpScale": 1.0 },
+      "MOTORBIKE": { "maxSpeed": 37.0, "accelRate": 4.2, "steerRateDeg": 135.0, "fuelBurnRate": 0.45, "hpScale": 0.85 },
+      "SPEEDBOAT": { "maxSpeed": 26.0, "accelRate": 3.0, "steerRateDeg": 105.0, "fuelBurnRate": 0.60, "hpScale": 1.1 }
+    }
+  },
+  "mapOverrides": {
+    "clearDefaultProps": false,
+    "playerSpawnX": null,
+    "playerSpawnZ": null,
+    "playerSpawnYawDeg": null,
+    "props": [],
+    "vehicles": []
+  },
+  "inGameAudio": {
+    "enabled": true,
+    "volume": 0.85,
+    "tracks": {}
+  },
+  "characterConfig": {
+    "moveSpeedScale": 1.0,
+    "jumpScale": 1.0,
+    "maxHp": 100.0,
+    "modelScale": 1.0,
+    "tintHex": ""
+  },
+  "outfits": [
+    {
+      "id": "outfit_shadow_commando",
+      "name": "Shadow Commando",
+      "subtitle": "Live-Ops Stealth Suit (Free)",
+      "primaryColorHex": "#202631",
+      "accentColorHex": "#00E5FF",
+      "costBp": 0,
+      "glbPackId": "",
+      "enabled": true
+    },
+    {
+      "id": "outfit_royal_striker",
+      "name": "Royal Striker",
+      "subtitle": "Live-Ops Festival Outfit (Free)",
+      "primaryColorHex": "#7A1D2A",
+      "accentColorHex": "#FFD54F",
+      "costBp": 0,
+      "glbPackId": "",
+      "enabled": true
+    }
+  ],
   "botBalance": {
     "difficultyOverride": "",
     "accuracyScale": 1.0,
@@ -72,7 +190,8 @@
     "holo_decoy": true,
     "recon_drone": true,
     "live_events": true,
-    "redeem_codes": true
+    "redeem_codes": true,
+    "bot_advanced_physics": false
   },
   "redeemCodes": [
     {
