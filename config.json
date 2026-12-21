@@ -1,5 +1,5 @@
 {
-  "configVersion": 6,
+  "configVersion": 7,
   "abRolloutPercent": 100,
   "maintenance": {
     "enabled": false,
@@ -68,10 +68,10 @@
   },
   "loginUi": {
     "tagline": "",
-    "badgeRight": "100 PLAYERS • 60 FPS",
+    "badgeRight": "",
     "title": "BATTLEZONE",
-    "overview": "Erangel, Miramar, Sanhok, Vikendi, Livik & 4v4 TDM. Drop with up to 100 combatants.",
-    "pills": ["100P BR", "DUO/SQUAD", "TRAINING"],
+    "overview": "",
+    "pills": [],
     "guestButton": "PLAY AS GUEST",
     "userPassButton": "USER / PASS",
     "signInTab": "SIGN IN",
@@ -80,7 +80,7 @@
     "passwordLabel": "Password (min 4 chars)",
     "loginButton": "LOGIN & DEPLOY",
     "registerButton": "REGISTER & DEPLOY",
-    "footerHint": "Guest & Username accounts save on this device. Use Google Sign-In for Cloud Sync & Global Leaderboard.",
+    "footerHint": "",
     "accentHex": "#F5A623",
     "secondaryHex": "#00D2FF",
     "bgTopHex": "#0A1220",
@@ -96,7 +96,7 @@
     "lowTitle": "LOW PACK",
     "lowSubtitle": "Smaller download\nSmoother FPS",
     "lowBadge": "Compact Low-RAM",
-    "qualityFooter": "Saved inside Android/data • Change anytime later",
+    "qualityFooter": "",
     "offlineButton": "CONTINUE OFFLINE",
     "retryButton": "RETRY"
   },
