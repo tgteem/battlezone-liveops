@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 5,
+  "catalogVersion": 6,
   "skeletonStandard": "mixamo_shared_v1",
   "storageHint": "Compatible with GitHub Releases, Cloudflare R2, Firebase Hosting & Play Asset Delivery (PAD).",
   "packs": [
@@ -18,6 +18,23 @@
       "skinName": "",
       "skeletonType": "terrain_glb_v1",
       "description": "Live-downloaded 3D island arena map (186.3k tris, GitHub Release V1.0.0) with automatic heightfield terrain collision."
+    },
+    {
+      "id": "char_bots_v1",
+      "name": "Bots & Player Character v1",
+      "category": "CHARACTER",
+      "version": 1,
+      "sizeMb": 18.68,
+      "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0.3/bots.fbx",
+      "localAssetPath": "",
+      "imageUrl": "",
+      "sha256": "46fdccd6140b9819dd4a12ecf9394ca79ba89e8265d2446b4ffe077202a281aa",
+      "bundled": false,
+      "enabled": true,
+      "previewColorHex": "#38BDF8",
+      "skinName": "",
+      "skeletonType": "mixamo_shared_v1",
+      "description": "Live-downloaded Mixamo FBX skeletal character (GitHub Release V1.0.3 bots.fbx) used across bots & player."
     },
     {
       "id": "gear_pharaoh_pack",

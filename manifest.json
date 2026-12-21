@@ -1,5 +1,5 @@
 {
-  "manifestVersion": 4,
+  "manifestVersion": 5,
   "minAppVersion": "1.0.0",
   "recommendedAppVersion": "1.0.0",
   "baseCdnUrl": "https://raw.githubusercontent.com/tgteem/battlezone-liveops/main",
@@ -46,6 +46,20 @@
       "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0.0/1battlezone_map.glb",
       "assetPath": "",
       "sha256": "22cd7266e054a1f1d616899f6af4b4346a042b8b58c8e4d85084e7831be13059",
+      "required": true,
+      "enabled": true
+    },
+    {
+      "id": "char_bots_v1",
+      "name": "Bots Character v1",
+      "type": "CHARACTER",
+      "category": "CHARACTER",
+      "version": 1,
+      "sizeBytes": 19585600,
+      "sizeMb": 18.68,
+      "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0.3/bots.fbx",
+      "assetPath": "",
+      "sha256": "46fdccd6140b9819dd4a12ecf9394ca79ba89e8265d2446b4ffe077202a281aa",
       "required": true,
       "enabled": true
     }
