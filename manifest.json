@@ -1,5 +1,5 @@
 {
-  "manifestVersion": 7,
+  "manifestVersion": 8,
   "minAppVersion": "1.0.0",
   "recommendedAppVersion": "1.0.0",
   "baseCdnUrl": "https://raw.githubusercontent.com/tgteem/battlezone-liveops/main",
@@ -25,7 +25,7 @@
       "name": "DLC Resource Catalog",
       "type": "CATALOG",
       "category": "CATALOG",
-      "version": 7,
+      "version": 8,
       "sizeBytes": 20480,
       "sizeMb": 0.02,
       "url": "",

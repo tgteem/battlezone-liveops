@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 7,
+  "catalogVersion": 8,
   "skeletonStandard": "mixamo_shared_v1",
   "storageHint": "Upload huge zips (>100 MB) to GitHub Releases (up to 2 GB/file), Cloudflare R2, or Firebase Storage.",
   "packs": [
@@ -67,6 +67,23 @@
       "skinName": "",
       "skeletonType": "mixamo_shared_v1",
       "description": "Mixamo FBX skeletal character (GitHub Release V1.0.3 bots.fbx)."
+    },
+    {
+      "id": "anim_emote_20_pack",
+      "name": "20 Emote Pack",
+      "category": "EMOTE",
+      "version": 1,
+      "sizeMb": 443.46,
+      "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0.6/animation.zip",
+      "localAssetPath": "animations/animation.zip",
+      "imageUrl": "",
+      "sha256": "",
+      "bundled": false,
+      "enabled": true,
+      "previewColorHex": "#F59E0B",
+      "skinName": "",
+      "skeletonType": "mixamo_shared_v1",
+      "description": "Optional 2548 CMU MoCap animation & 20 Emote Pack (GitHub Release V1.0.6 animation.zip). Core animations are already built into the APK!"
     }
   ]
 }
