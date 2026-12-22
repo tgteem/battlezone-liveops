@@ -63,7 +63,7 @@
     "bgBottomHex": "#0D141F",
     "downloadingTitle": "DOWNLOADING ASSETS",
     "qualityTitle": "Choose Resource Pack Quality",
-    "showTipsOnDownload": true,
+    "showTipsOnDownload": false,
     "tipIntervalMs": 2600
   },
   "loginUi": {
@@ -232,26 +232,7 @@
       "label": "India Operator Drop"
     }
   ],
-  "loadingTips": {
-    "en": [
-      "Drag horizontally in Lobby to inspect your 3D operator 360°.",
-      "SHA-256 verifies every mini-patch pack before applying.",
-      "Download only the DLC skins & voice packs you want to save storage.",
-      "Bots flank based on your habits — switch angles after firing!"
-    ],
-    "hinglish": [
-      "Lobby me ungli ghumao aur apne 3D operator ko 360° dekho!",
-      "Har mini-patch update SHA-256 se check hoke safe apply hota hai.",
-      "Sirf wahi DLC packs download karo jo chahiye — storage bachegi!",
-      "Bots tumhari movement learn karte hain — fight me cover badalte raho!"
-    ],
-    "hi": [
-      "लॉबी में ड्रैग करके अपने 3D ऑपरेटर को 360° घुमाकर देखें।",
-      "हर मिनी-पैच अपडेट SHA-256 से सत्यापित होकर लागू होता है।",
-      "स्टोरेज बचाने के लिए केवल पसंदीदा DLC पैक डाउनलोड करें।",
-      "बॉट्स आपकी दिशा सीखते हैं — फायरिंग के बाद कवर बदलें!"
-    ]
-  },
+  "loadingTips": {},
   "remoteStrings": {
     "en": {
       "dlc_title": "DLC RESOURCE STORE",
