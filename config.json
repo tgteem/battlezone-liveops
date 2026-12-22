@@ -1,5 +1,5 @@
 {
-  "configVersion": 9,
+  "configVersion": 10,
   "abRolloutPercent": 100,
   "maintenance": {
     "enabled": false,
@@ -105,6 +105,15 @@
     "apiBaseUrl": "",
     "requireGlobalUniqueName": true
   },
+  "assetOverrides": {
+    "animations": {},
+    "audio": {},
+    "guns": {},
+    "gunAnimations": {},
+    "characters": {},
+    "maps": {}
+  },
+  "downloadablePhotos": [],
   "weaponBalance": {
     "damageScale": 1.0,
     "recoilScale": 1.0,
