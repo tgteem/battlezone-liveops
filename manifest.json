@@ -1,5 +1,5 @@
 {
-  "manifestVersion": 6,
+  "manifestVersion": 7,
   "minAppVersion": "1.0.0",
   "recommendedAppVersion": "1.0.0",
   "baseCdnUrl": "https://raw.githubusercontent.com/tgteem/battlezone-liveops/main",
@@ -87,7 +87,7 @@
       "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0.3/bots.fbx",
       "assetPath": "characters/bots.fbx",
       "sha256": "46fdccd6140b9819dd4a12ecf9394ca79ba89e8265d2446b4ffe077202a281aa",
-      "required": false,
+      "required": true,
       "enabled": true
     }
   ]
