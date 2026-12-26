@@ -185,7 +185,7 @@
       "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.1/emote_animation.zip",
       "assetPath": "animations/emote_animation.zip",
       "sha256": "11ecc9cd142eb877b5bff368d7c3dd53881680dede3b0c2872190b540b215f6c",
-      "required": false,
+      "required": true,
       "enabled": true
     },
     {
