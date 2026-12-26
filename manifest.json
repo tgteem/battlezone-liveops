@@ -45,7 +45,7 @@
       "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0.0/1battlezone_map.glb",
       "assetPath": "maps/1battlezone_map.glb",
       "sha256": "22cd7266e054a1f1d616899f6af4b4346a042b8b58c8e4d85084e7831be13059",
-      "required": true,
+      "required": false,
       "enabled": true
     },
     {
@@ -129,7 +129,7 @@
       "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0.8/2animation.zip",
       "assetPath": "animations/2animation.zip",
       "sha256": "9d79267a602305be622c67133f99aa630e69f7d2d165dece2c649052d6474f67",
-      "required": false,
+      "required": true,
       "enabled": true
     },
     {
@@ -143,7 +143,7 @@
       "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0.8/3animation.zip",
       "assetPath": "animations/3animation.zip",
       "sha256": "8ce0049dbc90619ca3352f0f7b268890afe6d9bbc0f67118975a3402e3bb2493",
-      "required": false,
+      "required": true,
       "enabled": true
     },
     {
@@ -171,7 +171,7 @@
       "url": "https://github.com/tgteem/battlezone-liveops/releases/download/V1.0/1animation.zip",
       "assetPath": "animations/1animation.zip",
       "sha256": "30cff9db876d5cd7e51636c85efa2d429baa2384ffe5e6142b5f777d99b06623",
-      "required": false,
+      "required": true,
       "enabled": true
     },
     {
