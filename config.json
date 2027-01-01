@@ -1,5 +1,5 @@
 {
-  "configVersion": 10,
+  "configVersion": 11,
   "abRolloutPercent": 100,
   "maintenance": {
     "enabled": false,
@@ -159,28 +159,7 @@
     "modelScale": 1.0,
     "tintHex": ""
   },
-  "outfits": [
-    {
-      "id": "outfit_shadow_commando",
-      "name": "Shadow Commando",
-      "subtitle": "Live-Ops Stealth Suit (Free)",
-      "primaryColorHex": "#202631",
-      "accentColorHex": "#00E5FF",
-      "costBp": 0,
-      "glbPackId": "",
-      "enabled": true
-    },
-    {
-      "id": "outfit_royal_striker",
-      "name": "Royal Striker",
-      "subtitle": "Live-Ops Festival Outfit (Free)",
-      "primaryColorHex": "#7A1D2A",
-      "accentColorHex": "#FFD54F",
-      "costBp": 0,
-      "glbPackId": "",
-      "enabled": true
-    }
-  ],
+  "outfits": [],
   "botBalance": {
     "difficultyOverride": "",
     "accuracyScale": 1.0,
@@ -189,8 +168,8 @@
   },
   "featureFlags": {
     "weapons_rpg7": true,
-    "mode_payload": true,
-    "mode_sniper_training": true,
+    "mode_payload": false,
+    "mode_sniper_training": false,
     "dlc_store": true,
     "emotes": true,
     "voice_chat": true,
