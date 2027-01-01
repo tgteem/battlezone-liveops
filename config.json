@@ -11,7 +11,7 @@
     "minAppVersion": "1.0.0",
     "latestAppVersion": "1.0.0",
     "forceUpdate": false,
-    "notes": "Latest build ready with 50 Bot AI Physics Phases, 20 Character Animations & Live-Ops DLC Store.",
+    "notes": "Latest build ready with Tactical Bot AI, 20 Character Animations & Live-Ops DLC Store.",
     "storeUrl": ""
   },
   "notice": {
@@ -77,7 +77,7 @@
     "signInTab": "SIGN IN",
     "createAccountTab": "CREATE ACCOUNT",
     "usernameLabel": "Username (3-24 chars)",
-    "passwordLabel": "Password (min 4 chars)",
+    "passwordLabel": "Password (min 6 chars)",
     "loginButton": "LOGIN & DEPLOY",
     "registerButton": "REGISTER & DEPLOY",
     "footerHint": "",
