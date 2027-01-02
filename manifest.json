@@ -1,10 +1,10 @@
 {
-  "manifestVersion": 27,
+  "manifestVersion": 28,
   "minAppVersion": "1.0.0",
   "recommendedAppVersion": "1.0.0",
   "baseCdnUrl": "https://raw.githubusercontent.com/tgteem/battlezone-liveops/main",
-  "updatedAtIso": "2027-01-02T06:10:00Z",
-  "patchNotes": "5 Real 3D Vehicles auto-download (1985 Kawasaki Z1300, 2023 Hammerhead Trans-Am, 2025 Kuhl Racing A90 GR Supra Spec-D, Kamaz-Master 43509 Dakar Truck, Vintage Pink Retro Scooter) with realistic physics, original PBR textures, authentic per-vehicle engine audio, universal map spawning, and Lobby Vehicle Garage selector, plus Next Map, TDM map, bot character, guns & accessories, and 21 core FBX animations.",
+  "updatedAtIso": "2027-01-02T08:15:00Z",
+  "patchNotes": "All 73 unique motion-verified animations from 3 tactical FBX zip packs (8-way armed sprint/run/walk/crouch, 3-phase jump, 6 directional deaths, real reload, grenade throw, hit reaction, unarmed strafes & turns) auto-downloaded with zero duplicates, plus 5 real 3D vehicles, Next Map, bots, guns & accessories, and 21 core FBX animations.",
   "packs": [
     {
       "id": "core_liveops_config",
@@ -381,6 +381,48 @@
       "url": "https://github.com/tgteem/battlezone-liveops/releases/download/1.3/jab_khali_hath_game_me_cover_block_se_Jamin_me_kude.fbx",
       "assetPath": "animations/jab_khali_hath_game_me_cover_block_se_jamin_me_kude.fbx",
       "sha256": "",
+      "required": true,
+      "enabled": true
+    },
+    {
+      "id": "anim_pack_1_rifle_combat",
+      "name": "Rifle Combat, Reload, Grenade & Hit Pack",
+      "type": "ANIMATION",
+      "category": "ANIMATION",
+      "version": 1,
+      "sizeBytes": 20183700,
+      "sizeMb": 19.25,
+      "url": "https://github.com/tgteem/battlezone-liveops/releases/download/M1/1animation.zip",
+      "assetPath": "animations/1animation.zip",
+      "sha256": "30cff9db876d5cd7e51636c85efa2d429baa2384ffe5e6142b5f777d99b06623",
+      "required": true,
+      "enabled": true
+    },
+    {
+      "id": "anim_pack_2_unarmed_locomotion",
+      "name": "Unarmed Strafes & Turns Pack",
+      "type": "ANIMATION",
+      "category": "ANIMATION",
+      "version": 1,
+      "sizeBytes": 20008378,
+      "sizeMb": 19.08,
+      "url": "https://github.com/tgteem/battlezone-liveops/releases/download/Q/2animation.zip",
+      "assetPath": "animations/2animation.zip",
+      "sha256": "9d79267a602305be622c67133f99aa630e69f7d2d165dece2c649052d6474f67",
+      "required": true,
+      "enabled": true
+    },
+    {
+      "id": "anim_pack_3_tactical_8way_death",
+      "name": "8-Way Armed Locomotion, Crouch & Death Pack",
+      "type": "ANIMATION",
+      "category": "ANIMATION",
+      "version": 1,
+      "sizeBytes": 22030775,
+      "sizeMb": 21.01,
+      "url": "https://github.com/tgteem/battlezone-liveops/releases/download/U/3animation.zip",
+      "assetPath": "animations/3animation.zip",
+      "sha256": "8ce0049dbc90619ca3352f0f7b268890afe6d9bbc0f67118975a3402e3bb2493",
       "required": true,
       "enabled": true
     },
